@@ -1,9 +1,9 @@
 # Erick Esser
 
-**Crio produtos com vibe coding: dirijo a ideia e construo com IA ao meu lado.**
+**Crio meus projetos com vibe coding, com o auxílio de IA.**
 Fortaleza, Ceará, Brasil
 
-Trabalho com Claude, Antigravity e outras IAs para tirar projetos do papel: apps, jogos e automação de vídeo.
+A ideia, as decisões e a direção são minhas. Claude, Antigravity e outras IAs me auxiliam a tirar apps, jogos e automação de vídeo do papel.
 
 ## Projeto principal: Esser's Family
 
