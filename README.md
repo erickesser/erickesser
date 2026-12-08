@@ -89,7 +89,7 @@ Feito no Godot, com coleta, criação, construção e vida selvagem.
 
 ## 📬 Contato
 
-[![Instagram](https://img.shields.io/badge/Instagram-@erickesser-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/erickesser)
-![Discord](https://img.shields.io/badge/Discord-erickesser-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/erickesser)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/erickesser)
 
 </div>
