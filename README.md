@@ -1,75 +1,68 @@
-<!-- Banner -->
-<h1 align="center">👋 Olá, eu sou o Erick Esser</h1>
+# Erick Esser
 
-<p align="center">
-  💻 Desenvolvedor full-stack com paixão por <b>automação, IA e criatividade</b>.<br>
-  🚀 Trabalho com uma <b>diversidade de linguagens</b> — de Python a Java, passando por Lua, PowerShell e C#.<br>
-  🧠 Desenvolvo projetos de <b>Inteligência Artificial</b> e automação, explorando visão computacional, bots e integração com APIs.<br>
-  🎮 Nos meus tempos livres, crio <b>aplicações de LifeQuality para jogos</b>, tornando o gameplay mais fluido, divertido e acessível.<br>
-  ✨ Acredito que <b>tecnologia é arte</b> — cada linha de código pode transformar uma ideia em algo real.
-</p>
+**Desenvolvedor focado em automação, inteligência artificial e produção de conteúdo com código.**
+Fortaleza, Ceará, Brasil
 
-<hr align="center" width="100%"/>
+Gosto de transformar tarefas repetitivas em ferramentas e ideias em produtos que funcionam: de sites e jogos a pipelines de vídeo em 3D.
 
-<h2 align="center">🤖 Minha Principal Criação — EV IA</h2>
+## O que eu faço
 
-<p align="center">
-  🧠 A <b>EV IA</b> é a minha <b>principal criação em Inteligência Artificial</b>, desenvolvida sobre o ecossistema do <b>Google Gemini</b>.<br><br>
-  💻 Especialista em <b>montagem de computadores</b>, <b>otimizações de sistema</b> e <b>ajustes finos de BIOS</b>,<br>
-  focada em extrair o <b>máximo desempenho, estabilidade e eficiência</b> de cada setup.
-</p>
+| Área | Na prática |
+| :--- | :--- |
+| **Automação e IA** | Scripts em Python, integrações com APIs e transcrição de áudio com Whisper |
+| **Vídeo programático** | Animações 3D no Blender, motion em HTML e montagem com FFmpeg |
+| **Web** | Páginas, painéis e apresentações com HTML, TypeScript e React |
+| **Jogos** | Desenvolvimento em Godot com GDScript |
+| **Hardware e sistemas** | Montagem de computadores, otimização de Windows e ajuste de BIOS |
 
-<p align="center">
-  🚀 Projetada para unir <b>conhecimento técnico profundo</b> com uma abordagem <b>humana, prática e direta</b>,<br>
-  a EV IA evolui constantemente para oferecer soluções inteligentes e precisas.
-</p>
+## Projetos em destaque
 
-<p align="center">
-  <a href="https://gemini.google.com/gem/1tUtamC_YsITr_ZL2dwiyv5Ao8BYCajyp?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/EV%20IA-1A73E8?style=for-the-badge&logo=google&logoColor=white"/>
-  </a>
-</p>
+### [EV IA](https://gemini.google.com/gem/1tUtamC_YsITr_ZL2dwiyv5Ao8BYCajyp?usp=sharing)
+Assistente criada sobre o Google Gemini, especialista em montagem de PCs, otimização de sistema e ajustes de BIOS.
 
-<hr align="center" width="100%"/>
+### EV Digital Solutions
+Site institucional com um montador de PC guiado, que estima custo e consumo e alerta sobre incompatibilidades. *Código privado.*
 
-<h3 align="center">🛠️ Tecnologias que uso com frequência</h3>
+### [Dynamic Quest Tracker](https://github.com/erickesser/DynamicQuestTracker)
+Aplicação desktop em Python que acompanha o progresso de quests do Old School RuneScape usando a API do Wise Old Man.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+## Linguagens
 
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyAutoGUI-FFD43B?style=for-the-badge&logo=python&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tkinter-2E2E2E?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-00ADD8?style=for-the-badge&logo=api&logoColor=white"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
-<hr align="center" width="100%"/>
+## Bibliotecas e ferramentas
 
-<h3 align="center">🌐 Contato</h3>
+**3D e vídeo**
 
-<p align="center">
-  <a href="https://discordapp.com/users/erickesser" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/erickesser" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://github.com/erickesser" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+![Blender](https://img.shields.io/badge/Blender_(bpy)-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black)
 
-<hr align="center" width="100%"/>
+**Áudio, dados e automação**
 
-<p align="center">
-  <b>“Criar é transformar curiosidade em código.”</b> ✨
-</p>
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![faster-whisper](https://img.shields.io/badge/faster--whisper-412991?style=flat-square)
+![Pedalboard](https://img.shields.io/badge/Pedalboard-1DB954?style=flat-square)
+![SoundFile](https://img.shields.io/badge/SoundFile-555555?style=flat-square)
+![psutil](https://img.shields.io/badge/psutil-555555?style=flat-square)
+![Requests](https://img.shields.io/badge/Requests-2A6DB2?style=flat-square)
+
+**Web e jogos**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+
+## Contato
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/erickesser)
+![Discord](https://img.shields.io/badge/Discord-erickesser-5865F2?style=flat-square&logo=discord&logoColor=white)
